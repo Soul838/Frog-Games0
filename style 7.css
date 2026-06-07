@@ -1,0 +1,117 @@
+:root {
+    --bg-color: #050505;
+    --card-bg: #0f0f12;
+    --accent-purple: #8a2be2;
+    --text-main: #f0f0f0;
+    --text-dim: #a0a0a0;
+    --border: #1f1f25;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    height: 45vh;
+    background: linear-gradient(rgba(0,0,0,0.8), var(--bg-color)), 
+                url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1000') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 3px solid var(--accent-purple);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 4rem;
+    margin: 0;
+    letter-spacing: 15px;
+    text-shadow: 0 0 25px var(--accent-purple);
+}
+
+header p {
+    color: var(--accent-purple);
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 900px;
+    margin: -40px auto 60px;
+    padding: 0 20px;
+}
+
+.game-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 25px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-purple);
+}
+
+.status-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 60px;
+    background: var(--accent-purple);
+}
+
+h2 {
+    color: var(--accent-purple);
+    margin-top: 0;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+}
+
+.tags {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.tags span {
+    background: rgba(138, 43, 226, 0.15);
+    color: var(--accent-purple);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border: 1px solid rgba(138, 43, 226, 0.3);
+}
+
+.info-box {
+    text-align: center;
+    padding: 40px;
+    border-top: 1px solid var(--border);
+    font-style: italic;
+    color: var(--text-dim);
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    color: var(--text-dim);
+}
+
+@media (max-width: 768px) {
+    header h1 { font-size: 2.5rem; letter-spacing: 5px; }
+    .container { margin-top: 20px; }
+}

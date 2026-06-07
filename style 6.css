@@ -1,0 +1,111 @@
+:root {
+    --frog-blue: #945cb9;
+    --frog-green: #4b5a1f;
+    --dark-deep: #050505;
+    --dark-surface: #111111;
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--dark-deep);
+    color: var(--white);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.about-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: var(--dark-surface);
+    border-left: 6px solid var(--frog-blue);
+    padding: 60px;
+    position: relative;
+}
+
+/* Badge Superior */
+.badge {
+    background: var(--frog-green);
+    color: var(--white);
+    padding: 5px 15px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Título Impactante */
+.main-title {
+    font-size: 4rem;
+    font-weight: 900;
+    font-style: italic;
+    margin: 20px 0 10px 0;
+    line-height: 0.9;
+}
+
+.main-title span {
+    color: var(--frog-blue);
+    -webkit-text-stroke: 1px var(--frog-blue);
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #888;
+    margin-bottom: 50px;
+}
+
+/* Grid de Informações */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.about-item h3 {
+    color: var(--frog-blue);
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #222;
+    padding-bottom: 10px;
+}
+
+.about-item p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+/* Citação / Missão */
+.about-footer {
+    border-top: 1px solid #222;
+    padding-top: 30px;
+}
+
+blockquote {
+    font-style: italic;
+    font-size: 1.4rem;
+    color: var(--frog-blue);
+    text-align: center;
+    margin: 0;
+    font-weight: 300;
+}
+
+/* Efeito Decorativo */
+.about-container::before {
+    content: "FROG";
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 8rem;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.02);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .main-title { font-size: 2.5rem; }
+    .about-container { padding: 30px; }
+}

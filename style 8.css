@@ -1,0 +1,117 @@
+:root {
+    --bg: #050505;
+    --card: #0d0d10;
+    --purple: #a020f0;
+    --purple-light: #d896ff;
+    --text: #ffffff;
+    --text-dim: #999;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    overflow-x: hidden;
+}
+
+header {
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #1a0525 0%, #050505 100%);
+    border-bottom: 2px solid var(--purple);
+}
+
+header h1 {
+    font-size: 3.5rem;
+    letter-spacing: 12px;
+    margin: 0;
+    text-shadow: 0 0 15px var(--purple);
+}
+
+header p {
+    color: var(--purple-light);
+    letter-spacing: 4px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.game-card {
+    background: var(--card);
+    margin-bottom: 30px;
+    border-radius: 15px;
+    position: relative;
+    border: 1px solid #1a1a1a;
+    transition: all 0.3s ease;
+}
+
+.game-card:hover {
+    border-color: var(--purple);
+    box-shadow: 0 0 30px rgba(160, 32, 240, 0.2);
+    transform: translateX(10px);
+}
+
+.glow-line {
+    position: absolute;
+    left: 0;
+    top: 20%;
+    height: 60%;
+    width: 4px;
+    background: var(--purple);
+    box-shadow: 0 0 10px var(--purple);
+}
+
+.content {
+    padding: 30px 40px;
+}
+
+h2 {
+    color: var(--purple-light);
+    margin: 0 0 15px 0;
+    font-size: 1.8rem;
+}
+
+p {
+    color: var(--text-dim);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.tags {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.tags span {
+    font-size: 0.75rem;
+    background: rgba(160, 32, 240, 0.1);
+    color: var(--purple-light);
+    padding: 5px 15px;
+    border-radius: 50px;
+    border: 1px solid var(--purple);
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 60px;
+    color: #444;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+    header h1 { font-size: 2rem; letter-spacing: 5px; }
+    .game-card:hover { transform: none; }
+}

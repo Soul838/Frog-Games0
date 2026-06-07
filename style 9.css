@@ -1,0 +1,134 @@
+/* Cores e Variáveis */
+:root {
+    --bg-color: #0b0b0d;
+    --card-bg: #151518;
+    --primary-purple: #9d4edd;
+    --neon-purple: #c77dff;
+    --text-color: #e0e0e0;
+    --border-color: #3c096c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    /* Padrão de fundo gamer sutil */
+    background-image: radial-gradient(circle at 50% 50%, #1a0a2e 0%, #0b0b0d 100%);
+    font-family: 'Rajdhani', sans-serif;
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 5px;
+    border: 2px solid var(--border-color);
+    box-shadow: 0 0 20px rgba(157, 78, 221, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Detalhe estético no canto do card */
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    border-top: 4px solid var(--neon-purple);
+    border-left: 4px solid var(--neon-purple);
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.highlight {
+    color: var(--neon-purple);
+    text-shadow: 0 0 10px var(--primary-purple);
+}
+
+.line {
+    height: 3px;
+    background: linear-gradient(90deg, var(--primary-purple), transparent);
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: var(--neon-purple);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+input, textarea {
+    width: 100%;
+    background: #000;
+    border: 1px solid #333;
+    padding: 12px;
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1rem;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--neon-purple);
+    box-shadow: 0 0 10px rgba(199, 125, 255, 0.3);
+}
+
+textarea {
+    height: 120px;
+    resize: none;
+}
+
+.gamer-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-purple);
+    color: #fff;
+    border: none;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%); /* Corte diagonal nas pontas */
+    transition: all 0.4s ease;
+}
+
+.gamer-btn:hover {
+    background-color: var(--neon-purple);
+    box-shadow: 0 0 20px var(--primary-purple);
+    transform: scale(1.02);
+}
+
+.gamer-btn:active {
+    transform: scale(0.98);
+}

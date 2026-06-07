@@ -1,0 +1,119 @@
+/* Configurações de Cores e Reset */
+:root {
+    --bg-dark: #0a0a0c;
+    --bg-accent: #150a1d;
+    --purple-main: #8a2be2;
+    --purple-light: #bc8cf2;
+    --text-white: #e0e0e0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    overflow-x: hidden;
+}
+
+/* Layout Principal */
+.hero-section {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-accent) 100%);
+}
+
+/* Lado Esquerdo - Texto */
+.content-left {
+    flex: 1;
+    padding: 0 8%;
+    z-index: 2;
+}
+
+.tag {
+    color: var(--purple-light);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+h1 {
+    font-size: 4.5rem;
+    line-height: 1;
+    margin: 20px 0;
+    color: white;
+}
+
+h1 span {
+    color: var(--purple-main);
+    text-shadow: 0 0 20px rgba(138, 43, 226, 0.5);
+}
+
+p {
+    font-size: 1.2rem;
+    max-width: 500px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #b0b0b0;
+}
+
+.btn-primary {
+    background-color: var(--purple-main);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 4px;
+}
+
+.btn-primary:hover {
+    background-color: var(--purple-light);
+    box-shadow: 0 0 15px var(--purple-main);
+    transform: translateY(-2px);
+}
+
+/* Lado Direito - Imagem Grande */
+.image-right {
+    flex: 1.5; /* Faz a imagem ser maior que o texto */
+    height: 100vh;
+    position: relative;
+}
+
+.image-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
+    mask-image: linear-gradient(to left, black 80%, transparent 100%); /* Efeito de degradê na borda da imagem */
+    -webkit-mask-image: linear-gradient(to left, black 80%, transparent 100%);
+}
+
+/* Responsividade para Celulares */
+@media (max-width: 1024px) {
+    .hero-section {
+        flex-direction: column-reverse;
+    }
+    
+    .image-right {
+        width: 100%;
+        height: 50vh;
+        flex: none;
+    }
+    
+    .content-left {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    h1 { font-size: 3rem; }
+    
+    p { margin: 20px auto; }
+}

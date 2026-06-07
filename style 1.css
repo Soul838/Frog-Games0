@@ -1,0 +1,110 @@
+:root {
+    --bg-color: #0d0d0d;
+    --card-bg: #1a1a1a;
+    --accent-blue: #8e60b9;
+    --accent-gradient: linear-gradient(90deg, #2d0355 0%, #2d0355 100%);
+    --text-main: #ffffff;
+    --text-muted: #b3b3b3;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: var(--text-main);
+}
+
+/* Hero Section */
+.hero {
+    background: var(--accent-gradient);
+    padding: 60px 5%;
+    border-bottom-left-radius: 50px; /* Efeito arredondado da imagem */
+    margin-bottom: 40px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-style: italic;
+    font-weight: 900;
+    margin: 10px 0;
+    line-height: 1;
+}
+
+.badge {
+    background: #000000; /* Verde escuro do print */
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.btn-hero {
+    display: inline-block;
+    background: #000;
+    color: #fff;
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-top: 20px;
+    clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%); /* Efeito chanfrado do botão */
+}
+
+/* Grid de Cards */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.grid-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: var(--card-bg);
+    flex: 1;
+    min-width: 380px;
+    max-width: 380px;
+    border-top: 4px solid var(--accent-blue);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body h3 {
+    color: var(--accent-blue);
+    font-size: 1rem;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.card-body p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: var(--text-main);
+    text-transform: uppercase; /* Para seguir o estilo do print */
+
+}
+.card-body a {
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--accent-blue);
+    text-decoration: none;
+    text-transform: uppercase; /* Para seguir o estilo do print */
+}
